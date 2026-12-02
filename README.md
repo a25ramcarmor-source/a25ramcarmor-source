@@ -37,6 +37,7 @@ Actualmente estoy buscando una oportunidad de **prácticas como Software Develop
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode" />
 </p>
+
 ### Inteligencia Artificial
 
 - Claude Code
